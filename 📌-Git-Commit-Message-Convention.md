@@ -45,3 +45,18 @@ git commit -m "FEAT: 회원가입 기능 추가
 
 - 회원가입 기능 추가"
 ```
+
+***
+
+## 커밋 예시
+```
+== ex1
+✨Feat: "회원 가입 기능 구현"
+
+SMS, 이메일 중복확인 API 개발
+
+== ex2
+📚chore: styled-components 라이브러리 설치
+
+UI개발을 위한 라이브러리 styled-components 설치
+```
