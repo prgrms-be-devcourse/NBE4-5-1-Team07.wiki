@@ -8,7 +8,7 @@
   * 💄:lipstick: **Style** : UI / style 변경 | 코드 변경 없이 오타 등의 변경
   * ♻️:recycle: **Refactor**: 코드 리펙토링
   * 🚨:rotating_light: **Test**: 테스트 코드, 리펙토링 테스트 코드 추가
-  * 👷:construction_worker: **Chore** : 빌드 업무 수정, 패키지 매니저 수정
+  * 🔧:wrench: **Chore** : 빌드 업무 수정, 패키지 매니저 수정
 
 ### 2. 제목과 본문을 빈행으로 분리
 * 커밋 유형 이후 제목과 본문은 한글로 작성하여 내용이 잘 전달될 수 있도록 할 것
