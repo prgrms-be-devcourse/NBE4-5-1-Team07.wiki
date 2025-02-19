@@ -2,13 +2,13 @@
 
 ### 1. 커밋 유형 지정
 * 커밋 유형은 영어 대문자로 작성하기
-  * ✨ **Feat** : 새로운 기능 추가
-  * 🐛 **Fix** : 버그 수정
-  * 📑 **Docs** : 문서 수정
-  * 💄 **Style** : UI / style 변경 | 코드 변경 없이 오타 등의 변경
-  * ♻️ **Refactor**: 코드 리펙토링
-  * 🚨 **Test**: 테스트 코드, 리펙토링 테스트 코드 추가
-  * 🛠️ **Chore** : 빌드 업무 수정, 패키지 매니저 수정
+  * ✨:sparkles: **Feat** : 새로운 기능 추가
+  * 🐛:bug: **Fix** : 버그 수정
+  * 📝:memo: **Docs** : 문서 수정
+  * 💄:lipstick: **Style** : UI / style 변경 | 코드 변경 없이 오타 등의 변경
+  * ♻️:recycle: **Refactor**: 코드 리펙토링
+  * 🚨:rotating_light: **Test**: 테스트 코드, 리펙토링 테스트 코드 추가
+  * 👷:construction_worker: **Chore** : 빌드 업무 수정, 패키지 매니저 수정
 
 ### 2. 제목과 본문을 빈행으로 분리
 * 커밋 유형 이후 제목과 본문은 한글로 작성하여 내용이 잘 전달될 수 있도록 할 것
@@ -56,7 +56,7 @@ git commit -m "FEAT: 회원가입 기능 추가
 SMS, 이메일 중복확인 API 개발
 
 == ex2
-📚chore: styled-components 라이브러리 설치
+📚Chore: styled-components 라이브러리 설치
 
 UI개발을 위한 라이브러리 styled-components 설치
 ```
